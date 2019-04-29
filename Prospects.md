@@ -15,7 +15,8 @@ The tackles:
  - **Tristan Wirfs, OT, Iowa**
  - **Walker Little, OT, Stanford**
  - **Liam Eichenberg, OT, Notre Dame**
- No single tackle has truly pulled away from the pack and I don't expect this to change anytime soon. I personally am a fan of Thomas as he performed quite well vs Josh Allen and has the most tape vs high quality competition but this season could result in lots of movement
+ 
+No single tackle has truly pulled away from the pack and I don't expect this to change anytime soon. I personally am a fan of Thomas as he performed quite well vs Josh Allen and has the most tape vs high quality competition but this season could result in lots of movement
 
 The DBs:
 
