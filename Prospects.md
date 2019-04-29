@@ -2,7 +2,7 @@
 ### First round targets
 The Broncos are expected to pick in the 8-12 range again this year and I will show prospects accordingly (ie no top 5 locks like Chase Young or Tua). Also, as a personal rule, no WRs in the top half, no RBs in the first at all, and a skewing away from top half safeties.
 #### Stretch plays
-Broncos have a small chance of either being bad enough to get these guys, they might fall, or we would consider trading up a couple spots for them/
+Broncos have a small chance of either being bad enough to get these guys, they might fall, or we would consider trading up a couple spots for them
  - **Justin Herbert, QB, Oregon**: If he falls all the way to 10 or so, the Broncos should absolutely do their due diligence and consider taking him. Herbert would have been QB1 (probably) of 2019 and looks to fight Tua for that spot in 2020.
  - **Grant Delpit, S, LSU**: Delpit is slowly making his way into the top 10. He's an absolute gem of a safety, can make plays everywhere and might just be the best player in college football.
  - **Dylan Moses, LB, Alabama**: I personally was upset that Elway didn't take a flier on Mack Wilson to let Fangio do his LB magic but he has another shot here. This player is hands down a freak of nature. He walked into Tuscaloosa, ran a 4.46, squatted 500 and bench pressed 405. What the fuck. This athleticism translates on the field too as he has a natural feel for the position. He's sitting at around 15 on some mocks but expect him to lock up a top 7 spot around November.
@@ -28,7 +28,7 @@ The DBs:
  
 Like the tackles, no single CB is a lockdown monster like Jalen Ramsey so there's a lot of movement left. Although I'm very much a fan of Carter and his slot versatility, Elway is far more likely to draft a matchup machine like Henderson
 
-The LBs
+The LBs:
 
  - **Anfernee Jennings, LB, Alabama**
  - **Paddy Fisher, LB, Northwestern**
