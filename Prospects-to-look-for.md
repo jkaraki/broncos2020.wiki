@@ -1,4 +1,3 @@
-## Prospects to look for 
 ### First round targets
 The Broncos are expected to pick in the 8-12 range again this year and I will show prospects accordingly (ie no top 5 locks like Chase Young or Tua). Also, as a personal rule, no WRs in the top half, no RBs in the first at all, and a skewing away from top half safeties.
 #### Stretch plays
