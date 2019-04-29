@@ -25,7 +25,8 @@ The DBs:
  - **Trevon Diggs, CB, Alabama**
  - **Jeffrey Okudah, CB, Ohio State**
  - **Shyheim Carter, CB**
- Like the tackles, no single CB is a lockdown monster like Jalen Ramsey so there's a lot of movement left. Although I'm very much a fan of Carter and his slot versatility, Elway is far more likely to draft a matchup machine like Henderson
+ 
+Like the tackles, no single CB is a lockdown monster like Jalen Ramsey so there's a lot of movement left. Although I'm very much a fan of Carter and his slot versatility, Elway is far more likely to draft a matchup machine like Henderson
 
 The LBs
 
@@ -33,6 +34,7 @@ The LBs
  - **Paddy Fisher, LB, Northwestern**
  - **Shaquille Quarterman, LB, Miami**
  - **Isaiah Simmons, LB, Clemson**
+
 I believe Simmons is the best of this group and he should be Elway's #1 target heading into 2020. He can play all over and is perfect for the modern NFL.
 
 This is just a list of prospects, in the coming weeks they will all each have pages of scouting. 
