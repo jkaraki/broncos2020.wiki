@@ -11,13 +11,20 @@
 	 Finally. Joe do you really have that much faith in Flacco and Lock. Not really. Flacco is the definition of mediocrity. Optimism aside, Flacco shouldn't really lose us games with picks like Keenum but he won't elevate the offense on his own. Lock has almost Mahomes level upside bit his decision making is horrific. QB isn't a top 3 issue right now because it is not bad enough to preclude the Broncos from relevancy, but the support system isn't good enough to carry a meh QB anymore. If the Broncos somehow burn out and land a top 3 pick we should 100% move for Tua. But from where we would expect to pick, we should not be confident enough in any single guy to burn a high load of assets on, nor is our team complete enough (like the Eagles or Chiefs) to fill in for that lack of assets and support a rookie QB.
 
 ### Thinking for the short term future
- 6. WR
- 7. NT
- 8. DE
+ - **WR**: 
+Yes the next issue is WR over all else. Sure, we may have found the WR1 of the future with Courtland Sutton (who fits in perfectly with the extra verticality that Scangerello brings) but outside of him, the group has question marks. Sanders, of course, tore his Achilles, which is often a death sentence to explosive players. He also is 32 and on the last year of his deal. DaeSean Hamilton was supposed to be a route running expert, but did not blow anyone away. I was very much a fan of Tim Patrick in the back half of last season but he isn't the long term solution. And Demaryius Thomas is gone to the Patriots. We need to bolster our WR corps for whoever is our QB in 2020 before we are just left with a Sutton and noone situation.
+ - **NT**: 
+Elway decided not to address a position that goes only one deep on our team, 3-4 nose tackle. Last year Peko was the starter and Shelby Harris did a fine job backing him up. But now we lose roughly 50% of snaps at that position since Elway decided to let Peko go and no immediate solution. Fans can point to the Dre'mont Jones pick but there is no fit for him at nose tackle since he struggles a bit in the run game and is elite at interior pass pressure. We probably will bump Zach Kerr there in some rushes or forego the NT altogether in a decent amount of subpackages where we look to utilize our outside rushers more so that's why this position isn't higher. But of course it would always help to have a block eater on the inside to shut down a run game early.
+ - **DE**:
+ I am more comfortable with our 3-4 ends than tackle, mainly because Wolfe was brought back on a reasonable and should not decline drastically and Gotsis made some great steps forward last season. Demarcus Walker looks to be a bust after his second round selection in 2017 but Elway decided to let him figure it out for one more year. Adding Dre'mont Jones should bolster the depth of this group but there will definitely be concerns come 2020 if Wolfe's play regresses and if Jones is unable to step up. Snagging another second round DE next year could be right play if there is a run on WRs and RBs.
 ### Depth Only
- 9. IOL
- 10. RT 
- 11. OLB
- 12. TE 
- 13. RB
- 
+ - **IOL**:
+It shocks me to write this but I have faith in the middle of our line. Yes, we lost Matt Paradis on a very reasonable deal (3/29 with only 12 gtd) that we should have matched. But Connor McGovern filled in admirably last season and Ronald Leary has been a revelation at LG when healthy, one of Elway's many FA gems. The hole at RG left by moving McGovern to center was filled early on Day 2 of the the 2019 draft when Elway drafted perhaps the best and certainly the most versatile lineman, Dalton Risner. He should be plug and play at RG on day one and is able to play any position on the line. Our starters are locked in and Elway should just look for depth support in the later rounds of 2020.
+ - **RT**: 
+Elway decided to use some of the Paradis money on a right tackle, a massive position of need dating back to the Manning days. He went for the best one, Ja'Wuan James and locked up the young tackle for 4 years. I assume James will fill his role well (although it would be nice to for him to turn into Lane Johnson) and we will only have to worry about his backup. That is indeed a concern, especially looking at his injury record in Miami but shouldn't be a priority for Elway.
+ - **OLB**:
+I dont need to say much here. Broncos have one of the absolute best OLB duos in the league, with perennial DPOY candidate and HOFer Von Miller and on the other side, the guy who broke his rookie sack record, Bradley Chubb. We don't have to worry about this position for a couple years but because of the relentless pressure we exert, having rotational LBs is always important. We lost Shane Ray and Shaq Barrett and only added Justin Hollins so the cupboard is a little bare. However, since the starters are so rock solid, there's no real need to be concerned at this point in time.
+ - **TE** :
+This position used to make the top 5 need every year but not anymore. Elway moved down from 10 but still got a key offensive guy for our new offense in Noah Fant. He's not the Gronk clone everyone wants but his athleticism is unique and he plays violently in the run game. With a bevy of capable backups, we should not have to worry about this position for a while.
+ - **RB**: 
+Halfback went from a major issue two years ago to a two headed monster last year. Philip Lindsay had a dream of a rookie season and Royce Freeman was a tough downhill runner that was overlooked a bit as the Lindsay hype train got rolling. Devontae Booker is more than capable as RB3, especially as his hands got better. And at FB, Andy Janovich is already one of the best in business. Look for him to get more involved in the offense this year as he has all the traits of a Shanahan style fullback. We might opt to add a 5th or 6th round back next year to replace booker but our depth here is solid and our starters should contend for the pro bowl.
